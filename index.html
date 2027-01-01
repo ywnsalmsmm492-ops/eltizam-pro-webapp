@@ -3,15 +3,42 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>موقعي الأول</title>
+  <title>مُحسّن المصمم | Younis Studio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="card">
-    <h1>أهلاً بك في موقعي</h1>
-    <p id="message">اضغط الزر لتجربة التفاعل.</p>
-    <button id="btn">اضغط هنا</button>
+
+  <header class="header">
+    <h1>مُحسّن الصور والملحقات</h1>
+    <p>تحسين لوني ووضوح دقيق (+8%) مع قص سريع داخل المتصفح</p>
+  </header>
+
+  <main class="container">
+    <!-- شريط الأدوات -->
+    <section class="toolbar">
+      <label class="btn btn-primary" for="imageInput">
+        رفع صورة أو ملحق
+      </label>
+      <input type="file" id="imageInput" accept="image/*" hidden>
+
+      <button id="enhanceBtn" class="btn" disabled>تحسين ذكي (+8%)</button>
+      <button id="cropSquareBtn" class="btn" disabled>قص مربع 1:1</button>
+      <button id="resetBtn" class="btn" disabled>إعادة الأصل</button>
+      <button id="downloadBtn" class="btn btn-accent" disabled>تحميل PNG</button>
+    </section>
+
+    <!-- مساحة المعاينة -->
+    <section class="preview-box">
+      <p id="placeholderText">اختر صورة أو ملحق للبدء...</p>
+      <canvas id="canvas"></canvas>
+    </section>
+
+    <!-- شريط الحالة -->
+    <footer class="status-bar">
+      <span id="statusText">جاهز</span>
+    </footer>
   </main>
+
   <script src="script.js"></script>
 </body>
 </html>
